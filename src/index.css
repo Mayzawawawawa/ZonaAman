@@ -1,0 +1,21 @@
+/* STREAMING_CHUNK: Mengimpor basis gaya Tailwind v4 */
+@import "tailwindcss";
+
+/* Kustomisasi scrollbar modern tambahan untuk menyempurnakan UI */
+::-webkit-scrollbar {
+width: 8px;
+height: 8px;
+}
+
+::-webkit-scrollbar-track {
+background: #0f172a; /* slate-900 */
+}
+
+::-webkit-scrollbar-thumb {
+background: #334155; /* slate-700 */
+border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+background: #10b981; /* emerald-500 */
+}
